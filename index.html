@@ -24,7 +24,7 @@ body {
     max-width: 510px;
     margin: 25px auto;
     padding: 30px 22px;
-    background: rgba(255,255,255,.82);
+    background: rgba(255,255,255,.86);
     border: 1px solid #e8c77c;
     border-radius: 28px;
     box-shadow: 0 15px 50px #b76d8630;
@@ -37,11 +37,7 @@ body {
     animation: pulse 2s infinite;
 }
 
-h1 {
-    color: #bd718c;
-    font-size: 34px;
-}
-
+h1 { color: #bd718c; font-size: 34px; }
 h2 { color: #bd9441; }
 
 p {
@@ -109,6 +105,39 @@ button:active { transform: scale(.96); }
     color: #bd718c;
     font-size: 14px;
 }
+
+/* Семейная фотография */
+.memory-photo {
+    margin: 28px auto;
+    padding: 12px;
+    max-width: 390px;
+    background: linear-gradient(135deg,#fff8e9,#f8dce5,#fff3d4);
+    border: 2px solid #d5b16a;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px #bd718c40;
+    animation: appear 1.5s ease;
+}
+
+.memory-photo img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 3px solid white;
+}
+
+.photo-caption {
+    margin-top: 15px;
+    color: #b68b43;
+    font-size: 17px;
+}
+
+.memory-photo p {
+    font-size: 15px;
+    line-height: 1.7;
+    color: #89566b;
+}
+
 </style>
 </head>
 
@@ -119,7 +148,7 @@ button:active { transform: scale(.96); }
     <div class="flower">🌸</div>
 
     <h1>С днём рождения!</h1>
-    <h2>Мамочка, Екатерина ❤️</h2>
+    <h2>Мам,❤️</h2>
 
     <p>
         Сегодня твой день, и я хочу
@@ -127,6 +156,22 @@ button:active { transform: scale(.96); }
     </p>
 
     <p>Я тут немного постарался, надеюсь тебе понравится 😁</p>
+
+    <!-- НАША ФОТОГРАФИЯ -->
+    <div class="memory-photo">
+        <img src="./family-photo.webp" alt="Наше семейное фото">
+
+        <div class="photo-caption">
+            🌷 Одно из моих любимых воспоминаний 🌷
+        </div>
+
+        <p>
+            Помнишь нашу поездку? 
+            Надеюсь, впереди у нас будет ещё
+            очень много таких моментов
+            ❤️
+        </p>
+    </div>
 
     <hr class="gold-line">
 
@@ -160,14 +205,12 @@ button:active { transform: scale(.96); }
 
         <p>
             Прости если иногда вредничаю или
-            не слушаюсь 😅 Но знай что я тебя
+            не слушаюсь  Но знай что я тебя
             очень сильно люблю и ты для меня
             самый родной человек.
         </p>
 
-        <p>
-            С праздником тебя, мамуль! ❤️
-        </p>
+        <p>С праздником тебя, мамуль! ❤️</p>
 
         <div class="heart">💗🌷💗</div>
     </div>

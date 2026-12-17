@@ -3,43 +3,33 @@
 <html lang="ru">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Для Екатерины ❤️</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Для мамы ❤️</title>
+
 <style>
 * { box-sizing: border-box; }
 
 body {
     margin: 0;
     min-height: 100vh;
-    overflow-x: hidden;
+    padding: 20px 12px;
     font-family: Georgia, serif;
-    color: #704052;
-    background: linear-gradient(145deg, #fff0f4, #ffe0e9, #fff6e8);
     text-align: center;
-}
-
-.petal {
-    position: fixed;
-    top: -30px;
-    z-index: 0;
-    pointer-events: none;
-    animation: fall linear infinite;
-}
-
-@keyframes fall {
-    to { transform: translateY(110vh) rotate(540deg); }
+    color: #744354;
+    background: linear-gradient(145deg,#fff1f5,#f9dce7,#fff5e8);
+    overflow-x: hidden;
 }
 
 .container {
-    position: relative;
-    z-index: 1;
-    width: min(90%, 520px);
-    margin: 55px auto;
-    padding: 35px 24px;
+    max-width: 510px;
+    margin: 25px auto;
+    padding: 30px 22px;
+    background: rgba(255,255,255,.82);
     border: 1px solid #e8c77c;
     border-radius: 28px;
-    background: rgba(255,255,255,.78);
-    box-shadow: 0 15px 55px #b76d8630;
+    box-shadow: 0 15px 50px #b76d8630;
+    position: relative;
+    z-index: 2;
 }
 
 .flower {
@@ -47,18 +37,12 @@ body {
     animation: pulse 2s infinite;
 }
 
-@keyframes pulse {
-    50% { transform: scale(1.13); }
-}
-
 h1 {
-    color: #b66b83;
+    color: #bd718c;
     font-size: 34px;
 }
 
-.gold {
-    color: #bd9441;
-}
+h2 { color: #bd9441; }
 
 p {
     font-size: 18px;
@@ -66,21 +50,48 @@ p {
 }
 
 button {
-    border: 0;
+    display: block;
+    width: 100%;
+    max-width: 310px;
+    margin: 14px auto;
+    padding: 15px;
+    border: none;
     border-radius: 30px;
-    padding: 15px 25px;
-    margin: 10px 5px;
-    background: linear-gradient(120deg, #d98da7, #bd9441);
     color: white;
+    background: linear-gradient(120deg,#d98da7,#bd9441);
     font-size: 16px;
     cursor: pointer;
+    box-shadow: 0 5px 15px #bd718c30;
 }
 
 button:active { transform: scale(.96); }
 
-#letter {
-    display: none;
-    animation: appear 1.2s ease;
+.hidden { display: none; }
+
+.message {
+    animation: appear 1s ease;
+    padding: 12px;
+}
+
+.heart {
+    font-size: 32px;
+    animation: pulse 1.3s infinite;
+}
+
+.petal {
+    position: fixed;
+    top: -30px;
+    pointer-events: none;
+    z-index: 1;
+    animation: fall linear infinite;
+}
+
+@keyframes fall {
+    to { transform: translateY(110vh) rotate(540deg); }
+}
+
+@keyframes pulse {
+    50% { transform: scale(1.13); }
 }
 
 @keyframes appear {
@@ -88,76 +99,168 @@ button:active { transform: scale(.96); }
     to { opacity: 1; transform: translateY(0); }
 }
 
-.heart {
-    font-size: 35px;
-    animation: pulse 1.2s infinite;
+.gold-line {
+    border: none;
+    border-top: 1px solid #e8c77c;
+    margin: 22px 0;
+}
+
+.footer {
+    color: #bd718c;
+    font-size: 14px;
 }
 </style>
 </head>
+
 <body>
 
 <div class="container">
+
     <div class="flower">🌸</div>
 
     <h1>С днём рождения!</h1>
-    <h2 class="gold">Дорогая Екатерина ❤️</h2>
+    <h2>Мамочка, Екатерина ❤️</h2>
 
     <p>
-        Сегодня особенный день,
-        потому что сегодня родилась ты!
+        Сегодня твой день, и я хочу
+        сделать для тебя кое-что особенное.
     </p>
 
-    <button onclick="openLetter()">
-        💌 Открыть моё письмо
+    <p>Я тут немного постарался, надеюсь тебе понравится 😁</p>
+
+    <hr class="gold-line">
+
+    <button onclick="showLetter()">
+        💌 Прочитать моё письмо
     </button>
 
-    <div id="letter">
-        <hr style="border:1px solid #e8c77c">
+    <div id="letter" class="hidden message">
+
+        <h2>Мам, это для тебя ❤️</h2>
 
         <p>
-            Мамочка, поздравляю тебя с днём рождения! 🌷
+            Мамочка, с днём рождения тебя!
+            Я не всегда умею красиво говорить такие вещи,
+            но сегодня хочу сказать тебе самое главное.
         </p>
 
         <p>
-            Спасибо тебе за твою заботу,
-            доброту, терпение и любовь.
-            Я очень благодарен за всё,
-            что ты для меня делаешь.
+            Спасибо тебе за всё, за заботу,
+            за поддержку и за то что ты всегда рядом.
+            Я может не всегда это показываю,
+            но я очень ценю всё что ты для меня делаешь.
         </p>
 
         <p>
-            Желаю тебе крепкого здоровья,
-            счастья, исполнения желаний,
-            побольше поводов улыбаться
-            и как можно больше прекрасных дней!
+            Я очень хочу чтобы ты была счастлива,
+            никогда не болела и почаще улыбалась.
+            Чтобы у тебя было поменьше переживаний
+            и побольше хороших моментов.
         </p>
 
         <p>
-            Ты самый дорогой человек.
-            Я очень тебя люблю! ❤️
+            Прости если иногда вредничаю или
+            не слушаюсь 😅 Но знай что я тебя
+            очень сильно люблю и ты для меня
+            самый родной человек.
         </p>
 
-        <div class="heart">💗💗💗</div>
-        <h2 class="gold">С любовью, твой матвейка ❤️</h2>
+        <p>
+            С праздником тебя, мамуль! ❤️
+        </p>
+
+        <div class="heart">💗🌷💗</div>
     </div>
+
+    <hr class="gold-line">
+
+    <button onclick="hug()">
+        🫂 Обнять маму
+    </button>
+
+    <div id="hugMessage" class="hidden message">
+        <h2>Иди сюда, обниму! 🫂</h2>
+        <p>
+            Представь что я сейчас крепко тебя обнял.
+            Ты у меня самая лучшая мамочка ❤️
+        </p>
+    </div>
+
+    <button onclick="secret()">
+        🎁 Маленький секрет
+    </button>
+
+    <div id="secretMessage" class="hidden message">
+        <h2>Знаешь что? 🌷</h2>
+        <p>
+            Как бы ни складывалась жизнь,
+            я всегда буду рад что именно ты моя мама.
+            Очень тебя люблю! ❤️
+        </p>
+    </div>
+
+    <hr class="gold-line">
+
+    <div class="flower">💐</div>
+
+    <h2>С любовью, твой сын ❤️</h2>
+
+    <p class="footer">
+        Этот маленький подарок я сделал специально для тебя.
+    </p>
+
 </div>
 
 <script>
-function openLetter() {
+function showLetter() {
     document.getElementById("letter").style.display = "block";
-    document.querySelector("button").style.display = "none";
+    confetti();
 }
 
-const flowers = ["🌸", "🌷", "✨", "💗"];
+function hug() {
+    document.getElementById("hugMessage").style.display = "block";
+    confetti();
+}
 
-for (let i = 0; i < 22; i++) {
+function secret() {
+    document.getElementById("secretMessage").style.display = "block";
+    confetti();
+}
+
+function confetti() {
+    const symbols = ["❤️","💗","🌸","✨","🌷"];
+
+    for (let i = 0; i < 22; i++) {
+        const item = document.createElement("div");
+        item.textContent = symbols[Math.floor(Math.random()*symbols.length)];
+
+        item.style.position = "fixed";
+        item.style.left = Math.random()*100 + "vw";
+        item.style.top = "-30px";
+        item.style.fontSize = "24px";
+        item.style.zIndex = "10";
+        item.style.pointerEvents = "none";
+
+        document.body.appendChild(item);
+
+        item.animate([
+            { transform: "translateY(0) rotate(0deg)", opacity: 1 },
+            { transform: "translateY(100vh) rotate(360deg)", opacity: 0 }
+        ], {
+            duration: 2500 + Math.random()*1500
+        }).onfinish = () => item.remove();
+    }
+}
+
+const flowers = ["🌸","🌷","✨","💗"];
+
+for (let i=0; i<20; i++) {
     const petal = document.createElement("div");
     petal.className = "petal";
-    petal.textContent = flowers[Math.floor(Math.random() * flowers.length)];
-    petal.style.left = Math.random() * 100 + "vw";
-    petal.style.animationDuration = (5 + Math.random() * 8) + "s";
-    petal.style.animationDelay = (Math.random() * 8) + "s";
-    petal.style.fontSize = (15 + Math.random() * 18) + "px";
+    petal.textContent = flowers[Math.floor(Math.random()*flowers.length)];
+    petal.style.left = Math.random()*100 + "vw";
+    petal.style.animationDuration = (6+Math.random()*8)+"s";
+    petal.style.animationDelay = Math.random()*8+"s";
     document.body.appendChild(petal);
 }
 </script>
